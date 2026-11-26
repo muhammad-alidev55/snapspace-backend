@@ -75,12 +75,9 @@ Create a `.env` file in the root directory and add the configuration required by
 Example:
 
 ```env
-PORT=3000
 MONGODB_URI=your_mongodb_connection_string
 
-IMAGEKIT_PUBLIC_KEY=your_imagekit_public_key
 IMAGEKIT_PRIVATE_KEY=your_imagekit_private_key
-IMAGEKIT_URL_ENDPOINT=your_imagekit_url_endpoint
 ```
 
 Make sure the variable names match those used in your source code.
